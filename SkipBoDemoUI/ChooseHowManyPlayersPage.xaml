@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SkipBoDemoUI.ChooseHowManyPlayersPage"
+             BackgroundColor="Beige">
+    <VerticalStackLayout>
+        <Button
+            x:Name="onePlayerBtn"
+            Text="One Player (vs. Computer)"
+            Margin="10"
+            HorizontalOptions="Center"
+            Clicked="onePlayerBtn_Clicked"/>
+        <Button
+            x:Name="twoPlayerBtn"
+            Text="Two Players"
+            Margin="10"
+            HorizontalOptions="Center"
+            Clicked="twoPlayerBtn_Clicked"/>
+        <Button
+            x:Name="threePlayerBtn"
+            Text="Three Players"
+            Margin="10"
+            HorizontalOptions="Center"
+            Clicked="threePlayerBtn_Clicked"/>
+        <Button
+            x:Name="fourPlayerBtn"
+            Text="Four Players"
+            Margin="10"
+            HorizontalOptions="Center"
+            Clicked="fourPlayerBtn_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>
